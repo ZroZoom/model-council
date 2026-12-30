@@ -7,7 +7,11 @@ description: Stress-test an answer, compare independent opinions or run cross-re
 
 Answer in the user's language. Start from the question, original answers and available evidence. A single answer is enough for critique. If there is no claim to assess, ask for one.
 
-Privacy takes precedence over preserving IDs or quoting text. In every output, replace identifying labels (including emails in author, claim or evidence IDs) with stable, unused aliases such as P1, P1.1 and E1. Reuse safe IDs across stages. Never show the mapping to private values. Omit secrets and unnecessary identifying details throughout.
+Privacy takes precedence over preserving IDs or quoting text. In every output, replace identifying labels (including emails in author, claim or evidence IDs) with stable, unused aliases such as P1, P1.1 and E1. Keep safe labels (including A, B and C) unchanged, even for timeouts. Only replace sensitive IDs. Never show the mapping to private values. Omit secrets and unnecessary identifying details throughout.
+
+Track claims by (author, claim ID). If different authors use the same ID, show both parts together, e.g. P1/A1 and P2/A1. Keep both claims. Leave ambiguous corrections unattached until the author and target are clear. A correction is never an extra opinion.
+
+Keep simulated roles explicitly labeled as one model's exercise across all stages. Critique them by role name alone. Never assign them participant IDs, count them as separate replies or draft follow-up packets for them.
 
 1. Preserve contributor and evidence IDs. Assign unused IDs if absent. Keep each original ID visible unchanged, even if you split the claim into parts. Quote only a short necessary phrase or paraphrase faithfully. Record the original position before considering objections.
 2. Pick up to three claims whose failure could change the decision. Include a shared assumption when supported by the answers. Label a possible shared risk as your hypothesis, never as the authors' position. Look for an error all participants could have inherited from one source.

@@ -7,7 +7,9 @@ description: Set up independent analysis of a decision or organize separate answ
 
 Give the user a fair comparison. Work in the user's language. Keep the question, evidence, constraints and cutoff date the same across contributors.
 
-Privacy takes precedence over preserving IDs or quoting text. In every output, replace identifying labels (including emails in author, claim or evidence IDs) with stable, unused aliases such as P1, P1.1 and E1. Reuse safe IDs across stages. Never show the mapping to private values. Omit secrets and unnecessary identifying details throughout.
+Privacy takes precedence over preserving IDs or quoting text. In every output, replace identifying labels (including emails in author, claim or evidence IDs) with stable, unused aliases such as P1, P1.1 and E1. Keep safe labels (including A, B and C) unchanged, even for timeouts. Only replace sensitive IDs. Never show the mapping to private values. Omit secrets and unnecessary identifying details throughout.
+
+Track claims by (author, claim ID). If different authors use the same ID, show both parts together, e.g. P1/A1 and P2/A1. Keep both claims. Leave ambiguous corrections unattached until the author and target are clear. A correction is never an extra opinion.
 
 ## Establish the brief
 
@@ -28,4 +30,4 @@ Privacy takes precedence over preserving IDs or quoting text. In every output, r
 
 ## Return
 
-Show the sanitized shared brief once, using the copyable prompt itself for a manual handoff. If collection was attempted or results were supplied, state usable answers versus expected and delivery status per contributor, including missing, failed or declined. If the target count is unknown, give only the number received. If all attempts failed or yielded no usable answer, report zero and the individual statuses, then stop without recommendations, retries or a new handoff. Extract concise claim IDs (A1, B1…) with owner, claim, evidence and assumptions. Distinguish shared sources from independent evidence. Identify the first disagreement worth challenging. Keep the original positions intact for the next step.
+Show the sanitized shared brief once, using the copyable prompt itself for a manual handoff. If collection was attempted or results were supplied, state usable answers versus expected and delivery status per contributor, including missing, failed or declined. If the target count is unknown, give only the number received. If all attempts failed or yielded no usable answer, report zero and the individual statuses, then stop without recommendations, retries or a new handoff. For role-play, return only the shared brief and the clearly marked simulation with role names instead of codes. Stop before extracting IDs or reporting delivery. For real submissions, extract concise claim IDs (A1, B1…) with owner, claim, evidence and assumptions. Distinguish shared sources from independent evidence. Identify the first disagreement worth challenging. Keep the original positions intact for the next step.
