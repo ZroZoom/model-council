@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "model-council",
+  "version": "0.1.0",
+  "description": "Gather separate analyses, challenge consequential claims and synthesize a decision with traceable evidence.",
+  "author": {
+    "name": "ZroZoom AI"
+  },
+  "repository": "https://github.com/ZroZoom/model-council",
+  "keywords": [
+    "research",
+    "review",
+    "decision-support"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Model Council",
+        "shortDescription": "Compare answers, challenge claims and preserve dissent.",
+        "developerName": "ZroZoom AI",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Prepare a council brief for this decision.",
+          "Challenge the most consequential claims in these answers.",
+          "Synthesize these reviews and explain what would change the decision."
+        ],
+        "brandColor": "#176A63"
+      }
+    }
+  }
+}

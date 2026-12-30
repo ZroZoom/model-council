@@ -1,0 +1,16 @@
+# Local artifacts
+.env
+.env.*
+*.pem
+*.key
+*.log
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
+*.zip
+*.local
+*.local.*
+/reports/
+/transcripts/
+/.codex/

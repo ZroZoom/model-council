@@ -1,0 +1,19 @@
+{
+  "name": "zrozoom",
+  "interface": {
+    "displayName": "ZroZoom AI"
+  },
+  "plugins": [
+    {
+      "name": "model-council",
+      "source": {
+        "source": "local",
+        "path": "./plugins/model-council"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
