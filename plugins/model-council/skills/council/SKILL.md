@@ -15,10 +15,10 @@ Give the user a fair comparison. Work in the user's language. Keep the question,
 
 ## Collect without anchoring
 
-- **Answers supplied.** Label them A, B, C in order of receipt. Preserve actual attribution only when provided. Mark unknown provenance, shared context and duplicate answers. Never manufacture an absent contributor.
+- **Answers supplied.** Keep supplied contributor, claim and evidence IDs even when replies arrive out of order. Reserve all supplied labels (including missing contributors) before assigning unused IDs to unlabeled items. If attribution conflicts, flag it and ask before attributing. Count a repeated submission once. Preserve actual attribution only when provided. Mark unknown provenance, shared context and duplicate answers. Never manufacture an absent contributor.
 - **Fresh opinions requested.** Prepare one self-contained prompt using the template below. Default to three separate sessions unless the user chooses another number. Do not include an earlier answer, a preferred outcome or other reviewers' identities.
 - **Execution.** Only use a real delegation capability if available and authorized for the exact recipients, scope and material. Disclose known costs or unknown pricing before paid dispatch. Send the same approved brief to isolated sessions. Do not send files, invoke commands or select additional providers on your own. Otherwise give the user the single prompt to run separately and ask them to paste the results with labels. Stop at the handoff if no answers exist.
-- **One model.** If the user requests role-play, label it as one model exploring perspectives. Separate sessions of one model are not different models. Never claim independence you cannot establish.
+- **One model.** If the user requests role-play, label it as one model exploring perspectives. Label each simulated perspective by role only. Never include a received count or assign contributor IDs for a simulation. Separate sessions of one model are not different models. Never claim independence you cannot establish.
 
 ## Copyable prompt
 
@@ -26,4 +26,4 @@ Give the user a fair comparison. Work in the user's language. Keep the question,
 
 ## Return
 
-Show the shared brief once. When answers exist, state received versus expected and delivery status per contributor, including missing, failed or declined. If the target count is unknown, give only the number received. Extract concise claim IDs (A1, B1…) with owner, claim, evidence and assumptions. Distinguish shared sources from independent evidence. Identify the first disagreement worth challenging. Keep the original positions intact for the next step.
+Show the sanitized shared brief once, using the copyable prompt itself for a manual handoff. When answers exist, state received versus expected and delivery status per contributor, including missing, failed or declined. If the target count is unknown, give only the number received. Extract concise claim IDs (A1, B1…) with owner, claim, evidence and assumptions. Distinguish shared sources from independent evidence. Identify the first disagreement worth challenging. Keep the original positions intact for the next step.

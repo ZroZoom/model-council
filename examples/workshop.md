@@ -4,7 +4,7 @@ All venues, figures and answers below are fictional. Use the case in any order. 
 
 ## 1. Council
 
-> Should a workshop move to a larger room? The current room has 20 seats. A larger room costs an extra 120 units. Our rule is to move only when confirmed attendance exceeds 20. The booking deadline is Friday at noon. Three opinions were requested.
+> Should a workshop move to a larger room? The current room has 20 seats. A larger room costs an extra 120 units. Move if confirmed attendance exceeds 20. Otherwise keep the current room. The booking deadline is Friday at noon. Three opinions were requested.
 >
 > E1 · Registration dashboard, Thursday, row 1 — 24 registrations, 18 confirmed, 6 awaiting confirmation.
 >
@@ -20,10 +20,10 @@ Run the brief in separate sessions, or continue with these fictional responses.
 
 ## 2. Challenge
 
-| Claim | What to check | Finding |
-| --- | --- | --- |
-| A1 | Does the decision rule count registrations or confirmations? | E1 distinguishes them. The 24 registrations are real, but only 18 currently count. E2 repeats E1. |
-| B1 | How many pending confirmations would trigger a move? | Three more would make 21. Two more would only fill the current room. This assumes no cancellations. |
+| Claim ID | Strongest objection | Evidence and limits | Status | Decisive check |
+| --- | --- | --- | --- | --- |
+| A1 | The rule counts confirmations, not registrations. | E1 row 1 shows 24 registrations but 18 confirmed. E2 paragraph 2 repeats E1. | Contradicted | Check the confirmed field before the deadline. |
+| B1 | Pending responses could change the decision. | E1 row 1 shows six pending. Three additional confirmations suffice if nobody cancels. | Supported for now | Keep at 20 confirmed. Move at 21. |
 
 A follow-up for A might ask “Which field in E1 satisfies the move rule?” Until A actually replies, keep A1 as the original position.
 

@@ -19,6 +19,25 @@ def check(ok, message):
         raise SystemExit(message)
 
 
+def check_header(header, name):
+    """Check our two metadata fields, not arbitrary YAML. Codex checks discovery."""
+    fields = {}
+    block = False
+    for line in header.splitlines()[1:]:
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if block and line.startswith(" "):
+            fields["description"] += line.strip() + " "
+            continue
+        key, sep, value = line.partition(": ")
+        check(sep and key in ("name", "description") and key not in fields,
+              f"Invalid or duplicate metadata field in {name}")
+        block = key == "description" and value.strip() in ("|", ">", "|-", ">-")
+        fields[key] = "" if block else value.strip()
+    check(fields.get("name") == name and fields.get("description", "").strip(),
+          f"Invalid skill: {name}")
+
+
 def check_files():
     expected = {"plugin.json"} | {f"skills/{name}/SKILL.md" for name in SKILLS}
     check(not PLUGIN.is_symlink(), "Unexpected plugin symlink")
@@ -34,6 +53,7 @@ def check_files():
     entry = market["plugins"][0]
     check(entry["source"] == {"source": "local", "path": "./plugins/model-council"},
           "Marketplace must resolve to the local package")
+    check(entry["policy"] == {"installation": "AVAILABLE"}, "Unexpected install policy")
     check(entry["name"] == manifest["name"], "Plugin names disagree")
     check(entry["name"] + "@" + market["name"] == SELECTOR, "Selector mismatch")
     check(manifest["version"] == "0.1.0", "Unexpected version")
@@ -44,8 +64,7 @@ def check_files():
         text = (PLUGIN / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
         header, delimiter, body = text.partition("\n---\n")
         check(header.startswith("---\n") and delimiter and body.strip(), f"Empty skill: {name}")
-        fields = dict(line.split(": ", 1) for line in header.splitlines()[1:])
-        check(fields["name"] == name and fields["description"].strip(), f"Invalid skill: {name}")
+        check_header(header, name)
     print("Package OK:", ", ".join(sorted(SKILLS)))
 
 
