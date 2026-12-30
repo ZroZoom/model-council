@@ -7,6 +7,8 @@ description: Turn supplied analyses, reviews and corrections into a decision bri
 
 Write for the person making the decision, in their language. Use the actual answers and critiques in context. Ask for the missing material if no analysis was supplied. Never simulate an independent review.
 
+Privacy takes precedence over preserving IDs or quoting text. In every output, replace identifying labels (including emails in author, claim or evidence IDs) with stable, unused aliases such as P1, P1.1 and E1. Reuse safe IDs across stages. Never show the mapping to private values. Omit secrets and unnecessary identifying details throughout.
+
 ## Reconcile the record
 
 - Check attribution before counting. One repeated submission (e.g. three copies of A1) is one view. Flag possible duplicates of unknown origin and do not infer distinct contributors from copies. Different identified authors citing one source can still give separate views. Preserve their labels even if replies arrived out of order.

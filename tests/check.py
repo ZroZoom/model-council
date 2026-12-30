@@ -72,7 +72,10 @@ def check_codex():
     with tempfile.TemporaryDirectory() as tmp:
         home = Path(tmp) / "codex"
         home.mkdir()
-        env = dict(os.environ, HOME=tmp, CODEX_HOME=str(home), XDG_CONFIG_HOME=tmp)
+        env = {key: os.environ[key] for key in ("PATH", "SYSTEMROOT", "LANG")
+               if key in os.environ}
+        env.update(HOME=tmp, USERPROFILE=tmp, CODEX_HOME=str(home), XDG_CONFIG_HOME=tmp,
+                   TMPDIR=tmp, TEMP=tmp, TMP=tmp)
 
         def cli(*args):
             result = subprocess.run(["codex", "plugin", *args, "--json"], cwd=tmp,
